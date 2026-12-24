@@ -57,8 +57,8 @@ void app_main(void) {
 	Mutex: xSemaphoreCreateMutex()
 
 	This example is more similar to how a mutex should be used to protect
-	a resource. Semaphores are usually used to signal from one task to 
-	another that an event has happened.
+	a resource. Semaphores are usually used to signal between tasks or ISRs
+	that an event has happened.
 
 	*/
 
