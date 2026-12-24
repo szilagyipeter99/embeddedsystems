@@ -56,6 +56,10 @@ void app_main(void) {
 	Counting semaphore: xSemaphoreCreateCounting()
 	Mutex: xSemaphoreCreateMutex()
 
+	This example is more similar to how a mutex should be used to protect
+	a resource. Semaphores are usually used to signal from one task to 
+	another that an event has happened.
+
 	*/
 
 	xTaskCreate(blink_led_1, "Blink #1", 2048, NULL, 1, NULL);
